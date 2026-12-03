@@ -1,0 +1,12 @@
+/cook
+Me voy: no me preguntes nada, usa los valores por defecto para lo que falte, anótalos en BRIEF.md y empieza. Te reviso las capturas al volver.
+Target: Lumbre de Altura, una landing estática en español de México para una tostadora ficticia de café de Oaxaca. Hero con titular grande y una bolsa de café ilustrada solo con código (CSS/SVG). El botón «Ver el lote» baja a una ficha del café con origen, proceso y notas de cata.
+Stack: HTML y CSS en un solo index.html.
+References: refs/R01.png (hero de escritorio, 1440x900), refs/R02.png (hero en celular, 390x844), refs/R03.png (sección siguiente en escritorio, 1440x900). Misma calidad, estilo propio con identidad de Oaxaca: no copies la marca ni los textos.
+Bar: las referencias son el mínimo. Composición 8/10, tipografía 8/10, color 8/10 por shot.
+Rules: cero assets externos, sin audio, sin backend. Aplica la lista de slop prohibido de Cook. Trabaja solo dentro de esta carpeta.
+Time: tope duro de 75 minutos desde ahora (19:02 CDMX, revisa con date). Desde el minuto 65 cierra y registra la ronda en curso en cook/ROUNDS.md.
+Usage: suscripción de Claude, sin saldo extra. Un crítico sin contexto a la vez.
+Hardware: servidor Linux sin pantalla. Para los stills usa Playwright con Chromium headless (instálalo antes), viewports 1440x900 y 390x844 con deviceScaleFactor 2 igual que las referencias. Para los lado a lado usa scripts/side-by-side.mjs de la skill (node y ffmpeg instalados).
+Deliverable: index.html y los stills aprobables por shot. Nada de render final: me quedo con las capturas de la última ronda.
+Permissions: download no, push no, publish no.

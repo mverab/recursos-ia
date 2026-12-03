@@ -34,11 +34,7 @@ Cambia la marca, el contenido y las rutas de las referencias por los tuyos. Si t
 
 Lo corrí con la suscripción de Claude, así que no pagué extra. Cook se detuvo solo antes del tope: las notas llevaban doce rondas entre 6 y 7 y los críticos ya se contradecían. La meta de 8 en todo no se cumplió, y lo dejó escrito.
 
-Comparativos (arriba sin Cook, abajo con Cook):
-
-- [`comparativo-hero-escritorio.png`](comparativo-hero-escritorio.png)
-- [`comparativo-hero-celular.png`](comparativo-hero-celular.png)
-- [`comparativo-seccion-lote.png`](comparativo-seccion-lote.png)
+Las capturas lado a lado contra la referencia están en el video: hero en escritorio, hero en celular y la sección del lote. Este repo no guarda imágenes.
 
 ## Antes de darle más tiempo
 

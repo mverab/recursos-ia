@@ -17,6 +17,7 @@ Prompts, guías y checklists gratuitos para acompañar los videos de Vera Badía
 | [¿Tu agente perdió algo? Auditoría de confianza](recursos/claude-code-sabotaje-auditoria/README.md) | El prompt de auditoría que le di a Gemini 4 Neon y un checklist de 9 pasos para comprobar que tu agente no pierde contenido antes de aceptar un «ya quedó» | Básico |
 | [Cook: el mismo encargo con y sin la skill](recursos/cook-lumbre-de-altura/README.md) | Los dos prompts de la prueba (con `/cook` y en un solo turno), los comparativos contra la referencia y qué revisar antes de darle más tiempo | Intermedio |
 | [Amazon Ergo en Claude Code](recursos/amazon-ergo-claude-code/README.md) | Un lanzador para abrir Claude Code con Ergo u otro modelo por OpenRouter sin tocar tu configuración, y los 4 prompts del video con sus resultados | Básico |
+| [REA para editar video](recursos/rea-edicion-video/README.md) | Los 13 prompts del video para desarmar un video de referencia, sacar sus reglas, cortar tu grabación, hacer motion graphics y revisar; más los 5 errores que ya cometí | Intermedio |
 
 **No necesitas saber Git.** Abre el recurso, entra al prompt y copia su contenido. Para descargar todo, usa **Code → Download ZIP** en esta página.
 

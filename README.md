@@ -18,6 +18,7 @@ Prompts, guías y checklists gratuitos para acompañar los videos de Vera Badía
 | [Cook: el mismo encargo con y sin la skill](recursos/cook-lumbre-de-altura/README.md) | Los dos prompts de la prueba (con `/cook` y en un solo turno), los comparativos contra la referencia y qué revisar antes de darle más tiempo | Intermedio |
 | [Amazon Ergo en Claude Code](recursos/amazon-ergo-claude-code/README.md) | Un lanzador para abrir Claude Code con Ergo u otro modelo por OpenRouter sin tocar tu configuración, y los 4 prompts del video con sus resultados | Básico |
 | [REA para editar video](recursos/rea-edicion-video/README.md) | Los 13 prompts del video para desarmar un video de referencia, sacar sus reglas, cortar tu grabación, hacer motion graphics y revisar; más los 5 errores que ya cometí | Intermedio |
+| [Radar nocturno](recursos/radar-nocturno/README.md) | Los prompts para que Hermes Agent te arme un radar que cada noche revisa lanzamientos de IA y deja tres bandejas (encontradas, descartadas y por aprobar), con la prueba de la jaula y la página trampa | Básico |
 
 **No necesitas saber Git.** Abre el recurso, entra al prompt y copia su contenido. Para descargar todo, usa **Code → Download ZIP** en esta página.
 

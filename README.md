@@ -19,6 +19,7 @@ Prompts, guías y checklists gratuitos para acompañar los videos de Vera Badía
 | [Amazon Ergo en Claude Code](recursos/amazon-ergo-claude-code/README.md) | Un lanzador para abrir Claude Code con Ergo u otro modelo por OpenRouter sin tocar tu configuración, y los 4 prompts del video con sus resultados | Básico |
 | [REA para editar video](recursos/rea-edicion-video/README.md) | Los 13 prompts del video para desarmar un video de referencia, sacar sus reglas, cortar tu grabación, hacer motion graphics y revisar; más los 5 errores que ya cometí | Intermedio |
 | [Radar nocturno](recursos/radar-nocturno/README.md) | Los prompts para que Hermes Agent te arme un radar que cada noche revisa lanzamientos de IA y deja tres bandejas (encontradas, descartadas y por aprobar), con la prueba de la jaula y la página trampa | Básico |
+| [GPT 6.3 Astra en Codex](recursos/gpt-63-astra-codex/README.md) | Los 6 prompts del video (juego 3D, web de lujo, visual en menos de 100 KB, nave en 3D, demolición y un barco en Blender desde una foto), cómo elegir el modelo y qué hacer si se te corta el límite | Básico |
 
 **No necesitas saber Git.** Abre el recurso, entra al prompt y copia su contenido. Para descargar todo, usa **Code → Download ZIP** en esta página.
 

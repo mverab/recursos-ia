@@ -1,6 +1,6 @@
 # Muse Video 2: paquete de skills para tu agente
 
-Las 7 skills que usé en el video para que un agente investigue el mercado, escriba para Muse Video 2 y edite como un editor de video. Las comparte Higgsfield para que las uses con tu audiencia; aquí las tienes sueltas y en un solo zip.
+Las 7 skills que usé en el video para que un agente investigue el mercado, escriba para Muse Video 2 y edite como un editor de video. Las comparte Higgsfield para que las uses libremente.
 
 Funcionan con cualquier agente que lea skills (Claude Code, Codex, Hermes…) y tenga conectado **Higgsfield MCP** (`https://mcp.higgsfield.ai/mcp`). Están en inglés.
 
@@ -16,7 +16,7 @@ Funcionan con cualquier agente que lea skills (Claude Code, Codex, Hermes…) y 
 
 ## Cómo instalarlas
 
-1. Descarga el repositorio (**Code → Download ZIP**) o solo [`agent-skills-muse-video-2.zip`](agent-skills-muse-video-2.zip).
+1. Descarga el repositorio (**Code → Download ZIP** en la página principal).
 2. Copia las carpetas de las skills a la carpeta de skills de tu agente (en Claude Code: `~/.claude/skills/`).
 3. Conecta Higgsfield MCP a tu agente y pídele el video; cada paso nombra la skill que usa.
 

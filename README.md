@@ -22,6 +22,7 @@ Prompts, guías y checklists gratuitos para acompañar los videos de Vera Badía
 | [GPT 6.3 Astra en Codex](recursos/gpt-63-astra-codex/README.md) | Los 6 prompts del video (juego 3D, web de lujo, visual en menos de 100 KB, nave en 3D, demolición y un barco en Blender desde una foto), cómo elegir el modelo y qué hacer si se te corta el límite | Básico |
 | [Muse Video 2: paquete de skills](recursos/muse-video-2-skills/README.md) | Las 7 skills del video para que tu agente investigue el mercado, planee, genere con Muse Video 2, edite y revise un anuncio completo vía Higgsfield MCP | Intermedio |
 | [Seedance 2.6: de una maqueta en CAD a un anuncio inmobiliario](recursos/seedance-26-anuncio-inmobiliario/README.md) | Conecta Higgsfield y SolidCraft a tu agente con un solo prompt, más los prompts del video para diseñar el edificio, hacer el recorrido y convertirlo en anuncio con Seedance 2.6 | Intermedio |
+| [Hermes Agent en tu teléfono](recursos/hermes-agent-movil/README.md) | Los seis pasos para conectar la app oficial (iPhone y Android) al Hermes de tu computadora sin pagar la nube, los 5 prompts del video, qué revisar si no conecta y las dos cosas que nunca debes hacer | Básico |
 
 **No necesitas saber Git.** Abre el recurso, entra al prompt y copia su contenido. Para descargar todo, usa **Code → Download ZIP** en esta página.
 

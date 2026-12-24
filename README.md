@@ -23,6 +23,7 @@ Prompts, guías y checklists gratuitos para acompañar los videos de Vera Badía
 | [Muse Video 2: paquete de skills](recursos/muse-video-2-skills/README.md) | Las 7 skills del video para que tu agente investigue el mercado, planee, genere con Muse Video 2, edite y revise un anuncio completo vía Higgsfield MCP | Intermedio |
 | [Seedance 2.6: de una maqueta en CAD a un anuncio inmobiliario](recursos/seedance-26-anuncio-inmobiliario/README.md) | Conecta Higgsfield y SolidCraft a tu agente con un solo prompt, más los prompts del video para diseñar el edificio, hacer el recorrido y convertirlo en anuncio con Seedance 2.6 | Intermedio |
 | [Hermes Agent en tu teléfono](recursos/hermes-agent-movil/README.md) | Los seis pasos para conectar la app oficial (iPhone y Android) al Hermes de tu computadora sin pagar la nube, los 5 prompts del video, qué revisar si no conecta y las dos cosas que nunca debes hacer | Básico |
+| [Claude Opus 5.6: los 6 prompts del video](recursos/claude-opus-5-6-prompts/README.md) | Cuatro pruebas en puro código (ratón sobre un queso, pelícano, comercial de un tenis y pueblo nevado) con los tiempos de Opus 5.5, Opus 5.6 y GPT 6.3 Astra, más los dos encargos para dirigir un comercial y un tráiler con Muse Video 2 | Básico |
 
 **No necesitas saber Git.** Abre el recurso, entra al prompt y copia su contenido. Para descargar todo, usa **Code → Download ZIP** en esta página.
 
